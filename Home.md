@@ -1,0 +1,98 @@
+## Table of Contents
+  * [App Design](#app-design)
+    * [Objective](#objective)
+    * [Audience](#audience)
+    * [Experience](#experience)
+  * [Technical](#technical)
+    * [Screens](#Screens)
+    * [External services](#external-services)
+    * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
+  * [MVP Milestones](#mvp-milestones)
+    * [Week 1](#week-1)
+    * [Week 2](#week-2)
+    * [Week 3](#week-3)
+    * [Week 4](#week-4)
+    * [Week 5](#week-5)
+    * [Week 6](#week-6)
+
+---
+
+### App Design
+
+#### Objective
+Provide a simple structure for users to check into club meetings and administrators to keep attendance.
+
+#### Audience
+Clubs or casual groups that meet regularly.
+
+#### Experience
+All users create an account with simply their name and options to add other predetermined characteristics (a dropdown menu with email, grade, etc.). They have the option of joining a group on the home page through a several digit code (can be extended to a QR code in the future). The group may require them to add extra information, such as grade or troop number or phone number - the user will need to input that on the join page to continue. Once they join successfully, the group appears on their home page and they can tap the group to be taken to a table of events happening. Tapping one event leads to its sign in page. All the user's information is already filled out, based on the global info they provide (name + other account info) and the info specific to the group they joined (for example, grade or troop number), so they just need to press "sign in" to forward all that information. This bypasses the need to type in name, email, etc. at every single club meeting. In the future, admins can implement verification procedures, such as location tracking or QR scans. After the user signs in, the event will be highlighted green.
+All users can "create a group" (on the home page) and then become an admin of that group. Within the group, they can create events (extra button on the user-view events list), edit settings to require joining members to provide certain pieces of info, accept/deny/kick/promote members (all on the member list page), and view attendance info (possibly sent out to be reassembled on a Google sheet or somewhere).
+The home page has buttons for users to edit settings and their global profile.
+
+The MVP will probably only include: user global profile, groups/events, create groups/events, sign into events with global profile, and an "email data" option to be reassembled somewhere else.
+
+[Back to top ^](#)
+
+---
+
+### Technical
+
+#### Screens
+* Loading
+* Home
+* Global Profile
+* Settings
+* Join Group
+* Create Group
+* Group
+* Event
+* Create Event
+* Group Settings
+* Group Members
+
+
+#### External services
+* Firebase
+
+#### Views, View Controllers, and other Classes
+* Views
+  * [list all views you will need]
+* View Controllers
+  * [list all view controllers you will need]
+* Other Classes
+  * [list any other classes you will need]
+
+#### Data models
+* [list all Parse data models your app will need]
+
+[Back to top ^](#)
+
+---
+
+### MVP Milestones
+[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+
+#### Week 1
+_planing your app_
+* [goals for the week]
+
+#### Week 2
+_finishing a usable build_
+* [goals for the week, should be finishing a usable app]
+
+#### Week 3
+* [goals for the week]
+
+#### Week 4
+* [goals for the week, should be finishing all core features]
+
+#### Week 5
+_starting the polish_
+* [goals for the week]
+
+#### Week 6
+_submitting to the App Store_
+* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+
+[Back to top ^](#)
