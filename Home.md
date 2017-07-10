@@ -75,24 +75,32 @@ The MVP will probably only include: user global profile, groups/events, create g
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Link Firebase and plan out database structure
+* Save user information to database
+* Build home page layout (but no logic behind it) with dummy groups
+* Make functional global profile page
+* Group layout 
+* Event layout
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Functional event sign in page (can select event, display user profile info, press submit, return to group page, save sign in information to database)
+* Layout for "create event" page 
 
 #### Week 3
-* [goals for the week]
+* Finish "create event" functionality
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Set abilities for admins (create event, view user submitted sign in information)
+* Send database information of each event's sign in as json out from Firebase 
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Make members list
+* Make "create group" functionality (if ahead)
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Polish UI
 
 [Back to top ^](#)
