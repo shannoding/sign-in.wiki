@@ -86,12 +86,13 @@ The MVP will probably only include: user global profile, groups/events, create g
 
 #### Week 1
 _planing your app_
-* Link Firebase and plan out database structure
-* Save user information to database
-* Build home page layout (but no logic behind it) with dummy groups
-* Make functional global profile page
-* Group layout 
-* Event layout
+* Plan out database structure (0.5 hr)
+* Make functional profile page (ProfileViewController) (3 hours)
+* Create database service class (2 hours)
+* Save user information on ProfileViewController to database
+* Build home page layout (but no logic behind it) with segue-able groups (3 hours)
+* Group layout (1 hour)
+* Event layout (1 hour)
 
 #### Week 2
 _finishing a usable build_
