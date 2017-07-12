@@ -42,13 +42,11 @@ The MVP will probably only include: user global profile, groups/events, create g
 * Loading
 * Home
 * Global Profile
-* Settings
 * Join Group
 * Create Group
 * Group
 * Event
 * Create Event
-* Group Settings
 * Group Members
 
 
@@ -57,14 +55,27 @@ The MVP will probably only include: user global profile, groups/events, create g
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * GroupCollectionView
+  * MemberListTableView
+  * EventCollectionView
+  
 * View Controllers
-  * [list all view controllers you will need]
+  * LoginViewController
+  * HomeViewController
+  * ProfileViewController
+  * JoinGroupViewController
+  * CreateGroupViewController
+  * GroupViewController
+  * EventViewController
+  * MemberListViewController
+
 * Other Classes
-  * [list any other classes you will need]
+  * DatabaseReference+Location
+  * FirebaseService
+  * UIImage+Size 
 
 #### Data models
-* [list all Parse data models your app will need]
+* User
 
 [Back to top ^](#)
 
