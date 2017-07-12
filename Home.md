@@ -108,16 +108,21 @@ _finishing a usable build_
 * Create unique group code and save to database (2 hours)
 * Join group page layout (1 hour)
 * Save join group information to database (1 hour)
-* Let group joined appear on user's home page and be able to navigate into (5 hours)
+* Let group joined appear on user's home page and be able to navigate into (7 hours)
 
 #### Week 4
-* Set abilities for admins (create event, view user submitted sign in information)
-* Send database information of each event's sign in as json out from Firebase 
+* Only allow admins to segue into "Create Event", "Members List", "Settings (3 hours)
+* Let recently joined members appear on Pending in the member's list (5 hours)
+* Have pending groups show up grayed out and unable to segue on home page (1 hour)
+* Allow admins to approve/deny members and move approved members out of the pending table view (4 hours)
+* Allow approved members to enter a group they're approved for (3 hours)
+* Delete member from pending list and delete group on member's home page if denied (2 hours)
 
 #### Week 5
 _starting the polish_
-* Make members list
-* Make "create group" functionality (if ahead)
+* "Create group" layout (1 hour)
+* Save "create group" information to database, make the user who created the group addmin, generate unique key for group (6 hours)
+* Let created group appear on home page and segue (3 hours)
 
 #### Week 6
 _submitting to the App Store_
