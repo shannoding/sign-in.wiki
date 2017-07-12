@@ -86,7 +86,7 @@ The MVP will probably only include: user global profile, groups/events, create g
 
 #### Week 1
 _planing your app_
-* Plan out database structure (0.5 hr)
+* Plan out database structure (1 hr)
 * Make functional profile page (ProfileViewController) (3 hours)
 * Create database service class (2 hours)
 * Save user information on ProfileViewController to database
@@ -96,11 +96,19 @@ _planing your app_
 
 #### Week 2
 _finishing a usable build_
-* Functional event sign in page (can select event, display user profile info, press submit, return to group page, save sign in information to database)
-* Layout for "create event" page 
+* Functional event sign in page: tapping event will segue over to this page, display user profile info if already entered before, press submit, return to group page, save sign in information to database) (4 hours)
+* Layout for "create event" page (1 hour)
+* "Create event" button on group page segues over to CreateEventViewController, user can fill in fields and save to Firebase (4 hours)
+* Configure collection view of events to let event list update automatically (4 hours)
 
 #### Week 3
-* Finish "create event" functionality
+* Create TableView for members of a group (1 hour)
+* Assign admin status (part of User class) to certain members. Give admins' a name flair. (4 hours)
+* Group settings layout (1 hour)
+* Create unique group code and save to database (2 hours)
+* Join group page layout (1 hour)
+* Save join group information to database (1 hour)
+* Let group joined appear on user's home page and be able to navigate into (5 hours)
 
 #### Week 4
 * Set abilities for admins (create event, view user submitted sign in information)
