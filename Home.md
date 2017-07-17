@@ -90,12 +90,12 @@ _planing your app_
 * Make functional profile page (ProfileViewController) (3 hours)
 * Create database service class (2 hours)
 * Save user information on ProfileViewController to database
-* Build home page layout (but no logic behind it) with segue-able groups (3 hours)
-* Group layout (1 hour)
-* Event layout (1 hour)
 
 #### Week 2
 _finishing a usable build_
+* Build home page layout (but no logic behind it) with segue-able groups (3 hours)
+* Group layout (1 hour)
+* Event layout (1 hour)
 * Functional event sign in page: tapping event will segue over to this page, display user profile info if already entered before, press submit, return to group page, save sign in information to database) (4 hours)
 * Layout for "create event" page (1 hour)
 * "Create event" button on group page segues over to CreateEventViewController, user can fill in fields and save to Firebase (4 hours)
